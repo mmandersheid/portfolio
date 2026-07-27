@@ -38,7 +38,7 @@ export const experiencesData = [
     title: "Graduated Northern Michigan University",
     location: "Marquette, MI",
     description:
-      "Bachelor's of Science in Business Computer Information Systems.",
+      "Bachelor of Science in Business Computer Information Systems.",
     icon: React.createElement(LuGraduationCap),
     date: "2008-2012",
   },
