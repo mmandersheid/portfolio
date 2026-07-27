@@ -72,7 +72,15 @@ export const experiencesData = [
     description:
       "Remote IT Administrator for Return LLC., a passionate team specializing in sustainable, regenerative soil products.",
     icon: React.createElement(CgWorkAlt),
-    date: "2023-Present",
+    date: "2023-2024",
+  },
+  {
+    title: "Data-Entry / Data Quality Analyst - Able Medical",
+    location: "Remote",
+    description:
+      "Input data from manufacturing order time sequences into MS Dynamics Great Plains software. Managed quality and accuracy.",
+    icon: React.createElement(CgWorkAlt),
+    date: "2024-Present",
   },
 ] as const;
 
@@ -102,16 +110,20 @@ export const projectsData = [
 ] as const;
 
 export const skillsData = [
+  "ArcGIS",
+  "ArcGIS Online",
+  "QGIS",
+  "PostGIS/PostgreSQL",
   "HTML",
   "CSS",
   "JavaScript",
   "TypeScript",
+  "Python",
   "React",
   "Next.js",
-  "Node.js",
   "Git",
-  "Tailwind",
-  "MongoDB",
-  "Python",
-  "Framer Motion",
+  "Scripting",
+  "Windows/Windows Server",
+  "MacOS",
+  "SCCM and various other administrative tools",
 ] as const;

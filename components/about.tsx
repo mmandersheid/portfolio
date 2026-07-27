@@ -21,11 +21,7 @@ export default function About() {
       <p className="mb-3">
         "After earning a degree in Business Computer Information Systems, I started a demanding and fulfilling career in the IT sector. Throughout the past 13 years, I've refined my abilities as an IT specialist, offering thorough assistance and troubleshooting for an extensive array of hardware and software problems.
 
-        I'm now focusing my passion on software development after gaining a strong foundation in technology and problem-solving. I find the dynamic nature of programming to be fascinating. 
-        I'm currently studying {" "}
-        <span className="font-medium">
-          React, Next.js, Node.js, and MongoDB
-        </span>, and I'm always looking to learn more about these technologies and others.
+        I'm now focusing on geographic systems and spatial analysis after gaining a strong foundation in technology and problem-solving. I find the dynamic nature of programming and visual aesthetic of maps to be fascinating.
 
         {/* 
         After graduating with a degree in{" "}
@@ -46,7 +42,7 @@ export default function About() {
   </p>
       <p>
         <span className="italic">When I'm not coding</span>, I love rock-climbing, skateboarding, snowboarding, kayaking, and hiking. 
-        I also love painting, watching movies, and playing video games (Factorio). 
+        I also enjoy movies, making art, and bit of gaming.
         <p>I always enjoy{" "}
         <span className="font-medium">learning new things</span>."
         </p>
