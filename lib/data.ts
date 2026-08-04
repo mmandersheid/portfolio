@@ -78,24 +78,24 @@ export const experiencesData = [
     title: "Data-Entry / Data Quality Analyst - Able Medical",
     location: "Remote",
     description:
-      "Input data from manufacturing order time sequences into MS Dynamics Great Plains software. Managed quality and accuracy.",
+      "Entered manufacturing time sequences into MS Dynamics GP prior to ERP deployment. Maintain accuracy and quality of data.",
     icon: React.createElement(CgWorkAlt),
     date: "2024-Present",
   },
 ] as const;
 
 export const projectsData = [
-  {
+  /*{
     title: "CorpComment",
     description:
       "I worked as a full-stack developer on this startup project for 2 years. Users can give public feedback to companies.",
     tags: ["React", "Next.js", "MongoDB", "Tailwind", "Prisma"],
     imageUrl: corpcommentImg,
-  },
+  },*/
   {
     title: "rmtDev",
     description:
-      "Job board for remote developer jobs. I was the front-end developer. It has features like filtering, sorting and pagination.",
+      "Job board for remote developer jobs. It has features like filtering, sorting and pagination.",
     tags: ["React", "TypeScript", "Next.js", "Tailwind", "Redux"],
     imageUrl: rmtdevImg,
   },
