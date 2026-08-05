@@ -19,7 +19,7 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
-        "After earning a degree in Business Computer Information Systems and Networking, I started a fulfilling career in the IT sector. Throughout the past 14 years I've refined my abilities as an IT specialist, troubleshooting an extensive array of hardware and software problems. 
+        "After earning a degree in Business Computer Information Systems and Networking, I started a fulfilling career in the IT sector. Throughout the past 14 years I've refined my abilities as an IT specialist, troubleshooting a wide array of hardware and software problems. 
 
         My current focus is geographic systems and spatial analysis after gaining a strong foundation in software systems and problem-solving. I also dig map visualizations.
 
