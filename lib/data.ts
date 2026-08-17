@@ -3,7 +3,7 @@ import { CgWorkAlt } from "react-icons/cg";
 import { FaReact } from "react-icons/fa";
 import { LuGraduationCap } from "react-icons/lu";
 import corpcommentImg from "@/public/corpcomment.png";
-import rmtdevImg from "@/public/rmtdev.png";
+import mccall from "@/public/mccall.png";
 import wordanalyticsImg from "@/public/wordanalytics.png";
 
 export const links = [
@@ -93,11 +93,12 @@ export const projectsData = [
     imageUrl: corpcommentImg,
   },*/
   {
-    title: "rmtDev",
+    title: "McCall Impact Assessment",
     description:
-      "Job board for remote developer jobs. It has features like filtering, sorting and pagination.",
-    tags: ["React", "TypeScript", "Next.js", "Tailwind", "Redux"],
-    imageUrl: rmtdevImg,
+      "This map illustrates runoff potential for wetlands in and around McCall, Idaho.",
+    tags: ["ArcGIS Pro", "ArcGIS Online", "web maps"],
+    imageUrl: mccall,
+    linkUrl:"https://arcg.is/1yrqSe4",
   },
   {
     title: "Word Analytics",

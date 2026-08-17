@@ -43,9 +43,9 @@ export default function About() {
       <p>
         <span className="italic">When I'm not coding things</span>, I love rock-climbing, skateboarding, snowboarding, kayaking, and hiking. 
         I also enjoy movies, making art, and bit of gaming.
-        <p>I always enjoy{" "}
+        I always enjoy{" "}
         <span className="font-medium">learning new things</span>."
-        </p>
+        
       </p>
     </motion.section>
   );

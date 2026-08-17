@@ -1,9 +1,9 @@
-import React from "react";
+/*import React from "react";
 import { FaPaperPlane } from "react-icons/fa";
-import { experimental_useFormStatus as useFormStatus } from "react-dom";
+import { useFormStatus as FormStatus } from "react-dom";
 
 export default function SubmitBtn() {
-  const { pending } = useFormStatus();
+  const { pending } = FormStatus();
 
   return (
     <button
@@ -22,3 +22,4 @@ export default function SubmitBtn() {
     </button>
   );
 }
+*/
