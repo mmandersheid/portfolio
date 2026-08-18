@@ -78,7 +78,7 @@ export const experiencesData = [
     title: "Data-Entry / Data Quality Analyst - Able Medical",
     location: "Remote",
     description:
-      "Entered manufacturing time sequences into MS Dynamics GP prior to ERP deployment. Maintain accuracy and quality of data.",
+      "Entered manufacturing time sequences into MS Dynamics GP prior to ERP migration. Maintain accuracy and quality of data.",
     icon: React.createElement(CgWorkAlt),
     date: "2024-Present",
   },
