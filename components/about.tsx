@@ -19,9 +19,9 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
-        "After earning a degree in Business Computer Information Systems and Networking, I started a fulfilling career in the IT sector. Throughout the past 14 years I've refined my abilities as an IT specialist, troubleshooting a wide array of hardware and software problems. 
+        "After earning a degree in Business Computer Information Systems and Networking, I started a fulfilling 14 years as an IT specialist and technician, learning Windows and MacOS environments inside and out, and troubleshooting an extensive array of hardware and software problems. 
 
-        My current focus is geographic systems and spatial analysis after gaining a strong foundation in software systems and problem-solving. I also dig map visualizations.
+        My current focus is geographic systems and spatial analysis after gaining a strong foundation in software systems, programming, and problem-solving. I'm eager to shift direction towards professional GIS roles, and am excited to see where this new path leads.
 
         {/* 
         After graduating with a degree in{" "}
@@ -42,7 +42,7 @@ export default function About() {
   </p>
       <p>
         <span className="italic">When I'm not coding things</span>, I love rock-climbing, skateboarding, snowboarding, kayaking, and hiking. 
-        I also enjoy movies, making art, and bit of gaming.
+        I also enjoy movies, painting, and photo books.
         I always enjoy{" "}
         <span className="font-medium">learning new things</span>."
         

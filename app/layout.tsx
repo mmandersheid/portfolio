@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "Matt | Personal Portfolio",
-  description: "Matt is a full-stack developer.",
+  description: "Matt is a software and hardware specialist.",
 };
 
 export default function RootLayout({

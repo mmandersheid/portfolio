@@ -63,8 +63,8 @@ export default function Intro() {
         animate={{ opacity: 1, y: 0 }}
       >
         <span className="font-bold">Hello</span>, my name is Matt. I'm an{" "}
-        <span className="font-bold">app creator and systems specialist.</span>{" "} I enjoy <span className="italic">web design & front-end tech</span>. My current focus is{" "}
-        <span className="underline">ArcGIS, PostgreSQL, and Geospatial Analysis</span>.
+        <span className="font-bold">app creator and systems specialist.</span>{" "} I enjoy <span className="italic">web design & front-end frameworks</span>. My current focus is{" "}
+        <span className="underline">ArcGIS, PostgreSQL, and Geospatial Analysis</span>. This space is desgined to be a portfolio, as much as being a work-in-progress sandbox for creative tools.
       </motion.h1>
 
       <motion.div
@@ -89,7 +89,7 @@ export default function Intro() {
 
         <a
           className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10"
-          href="/CV.pdf"
+          href="/resume2026.pdf"
           download
         >
           Download CV{" "}
