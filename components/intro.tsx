@@ -64,7 +64,7 @@ export default function Intro() {
       >
         <span className="font-bold">Hello</span>, my name is Matt. I'm an{" "}
         <span className="font-bold">app creator and systems specialist.</span>{" "} I enjoy <span className="italic">web design & front-end frameworks</span>. My current focus is{" "}
-        <span className="underline">ArcGIS, PostgreSQL, and Geospatial Analysis</span>. This space is desgined to be a portfolio, as much as being a work-in-progress sandbox for creative tools.
+        <span className="underline">ArcGIS, PostgreSQL, and Geospatial Analysis</span>. This space is designed to be a portfolio, as much as work-in-progress sandbox for creative tools.
       </motion.h1>
 
       <motion.div
